@@ -3,5 +3,27 @@
  "buildCommand": "",
  "installCommand": "",
  "outputDirectory": ".",
- "cleanUrls": false
+ "cleanUrls": false,
+ "redirects": [
+  {
+   "source": "/mountain.html",
+   "destination": "/library.html",
+   "permanent": false
+  },
+  {
+   "source": "/line.html",
+   "destination": "/library.html",
+   "permanent": false
+  },
+  {
+   "source": "/minus-one.html",
+   "destination": "/library.html",
+   "permanent": false
+  },
+  {
+   "source": "/same-but-different.html",
+   "destination": "/library.html",
+   "permanent": false
+  }
+ ]
 }
