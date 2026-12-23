@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>라이브러리 | 소마소울 서울</title>
+<meta name="description" content="소마소울 서울의 카드뉴스와 활동 가이드를 내려받는 곳. 비밀번호는 소마소울 레터로 알려드립니다.">
+<meta property="og:type" content="website"><meta property="og:title" content="라이브러리 | 소마소울 서울"><meta property="og:description" content="소마소울 서울의 카드뉴스와 활동 가이드를 내려받는 곳. 비밀번호는 소마소울 레터로 알려드립니다.">
+<meta property="og:image" content="https://www.somasoulseoul.com/share.png"><meta property="og:url" content="https://www.somasoulseoul.com/library">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/hahmlet@5.3.1/index.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="shut">
+<a class="skip" href="#main">본문으로 가기</a>
+<nav class="top" aria-label="메뉴"><a class="brand" href="index.html"><img src="img/mark.png" alt="" width="44" height="45"><span><b lang="en">Soma Soul Seoul</b><small>소마소울 서울</small></span></a>
+<div class="links"><a href="stories.html">이야기</a><a href="library.html" aria-current=page>라이브러리</a><a href="about.html">소마소울은</a><a class="btn" href="#letter">레터 구독</a></div></nav>
+<main id="main">
+<header class="lock"><div><h1>카드뉴스 라이브러리</h1><p class="en" lang="en">The Library</p><p>저장해두고 아이와 함께 꺼내 보세요. 마음에 드는 카드뉴스를 PDF나 이미지로 내려받을 수 있습니다.</p></div>
+<form id="pwForm" novalidate><label for="pw">비밀번호</label><div class="pw"><input id="pw" type="password" autocomplete="off" autocapitalize="none" spellcheck="false"><button class="btn" type="submit">열기</button></div><label class="see"><input type="checkbox" id="see">비밀번호 보기</label>
+<p id="pwMsg" role="status" aria-live="polite"></p><p class="how">비밀번호가 없으신가요? <a href="#letter">레터를 구독</a>하시면 알려드립니다.</p></form></header>
+<div class="pad lib" id="list"><button class="item" data-id="mars"><img src="img/cover-mars.jpg" alt="" loading="lazy"><h2>억만장자가 내 아이를 화성에 보내겠다고 합니다</h2><span>미래교육, 8장</span><em>비밀번호로 열기</em></button><button class="item" data-id="eighty"><img src="img/cover-eighty.jpg" alt="" loading="lazy"><h2>여든 살의 내가 오늘로 돌아온다면</h2><span>부모 이야기, 12장</span><em>비밀번호로 열기</em></button><button class="item" data-id="mountain"><img src="img/cover-mountain.jpg" alt="" loading="lazy"><h2>값싼 도파민, 왜 아이에게 안 좋을까요? (+부모 실천 3가지)</h2><span>아이의 뇌 이야기, 9장</span><em>비밀번호로 열기</em></button><button class="item" data-id="guide"><img src="img/cover-guide.jpg" alt="" loading="lazy"><h2>초등 미래교육 가이드: 학년별 활동과 10분 탐구 루틴</h2><span>활동 가이드, 6장</span><em>비밀번호로 열기</em></button><button class="item" data-id="minus-one"><img src="img/cover-minus-one.jpg" alt="" loading="lazy"><h2>신경가소성, 하나를 빼보는 놀이 5가지</h2><span>아이의 뇌 이야기, 8장</span><em>비밀번호로 열기</em></button><button class="item" data-id="same-but-different"><img src="img/cover-same-but-different.jpg" alt="" loading="lazy"><h2>미엘린이 좋아지는 일상 이야기</h2><span>아이의 뇌 이야기, 8장</span><em>비밀번호로 열기</em></button><button class="item" data-id="forest-friday"><img src="img/cover-forest-friday.jpg" alt="" loading="lazy"><h2>영국 왕실이 숲으로 간 이유</h2><span>세계 교육, 8장</span><em>비밀번호로 열기</em></button><button class="item" data-id="screen-rules"><img src="img/cover-screen-rules.jpg" alt="" loading="lazy"><h2>테크 리더들은 자기 아이를 어떻게 보호했을까요?</h2><span>미래교육, 8장</span><em>비밀번호로 열기</em></button><button class="item" data-id="search-and-ai"><img src="img/cover-search-and-ai.jpg" alt="" loading="lazy"><h2>AI를 받지 않으면, 검색도 없습니다</h2><span>미래교육, 7장</span><em>비밀번호로 열기</em></button><button class="item" data-id="line"><img src="img/cover-line.jpg" alt="" loading="lazy"><h2>“선 밟으면 안 돼!”</h2><span>감각 시리즈, 6장</span><em>비밀번호로 열기</em></button></div>
+<dialog id="view" aria-labelledby="vt"><div class="vh"><h2 id="vt"></h2><button id="close">닫기</button></div><div class="strip" id="strip" tabindex="0" aria-label="카드뉴스 그림"></div>
+<div class="vc"><button id="prev">이전</button><output id="cnt"></output><button id="next">다음</button><button class="main" id="dpdf">PDF 저장</button><button id="djpg">이 장만 저장</button></div><p class="vn" id="note" role="status"></p></dialog>
+<script type="application/json" id="manifest">{"salt": "J01SeB06IeRUt1/IB6Cgwg==", "iter": 600000, "check": "3lN9e5bfh2OZVMAHTlhsNXX/qdESxODm0Cer8CN+uIA=", "items": [{"id": "mars", "title": "억만장자가 내 아이를 화성에 보내겠다고 합니다"}, {"id": "eighty", "title": "여든 살의 내가 오늘로 돌아온다면"}, {"id": "mountain", "title": "값싼 도파민, 왜 아이에게 안 좋을까요? (+부모 실천 3가지)"}, {"id": "guide", "title": "초등 미래교육 가이드: 학년별 활동과 10분 탐구 루틴"}, {"id": "minus-one", "title": "신경가소성, 하나를 빼보는 놀이 5가지"}, {"id": "same-but-different", "title": "미엘린이 좋아지는 일상 이야기"}, {"id": "forest-friday", "title": "영국 왕실이 숲으로 간 이유"}, {"id": "screen-rules", "title": "테크 리더들은 자기 아이를 어떻게 보호했을까요?"}, {"id": "search-and-ai", "title": "AI를 받지 않으면, 검색도 없습니다"}, {"id": "line", "title": "“선 밟으면 안 돼!”"}]}</script><section class="news" id="letter"><div><h2>소마소울<br>레터</h2><p class="en" lang="en">The Soma Soul Letter</p></div>
+<div><p class="sub">아이의 내면을 놓치고 싶지 않은 부모를 위한 레터</p>
+<p class="body">격주 한 편, 신경과학과 감각의 언어로 다시 읽는 양육 이야기를 전해드립니다. 라이브러리 비밀번호도 레터로 알려드립니다.</p>
+<p class="when">첫 레터는 2027년 1월에 시작합니다.</p>
+<form class="nl-form" id="nlForm" novalidate><input type="email" id="nlEmail" placeholder="이메일 주소" autocomplete="email" aria-label="이메일 주소"><button class="btn" type="submit">레터 구독하기</button></form>
+<label class="nl-agree"><input type="checkbox" id="nlAgree" form="nlForm"><span>(필수) 레터 발송을 위한 <a href="letter.html#privacy">개인정보 수집 및 이용</a>에 동의합니다.</span></label>
+<p class="nl-msg" id="nlMsg" role="status" aria-live="polite"></p></div></section>
+</main>
+<footer><p class="end">하나의 놀이, 하나의 발견.<br>오늘도 우리 아이를 조금 더 알아갑니다.</p>
+<div class="base"><a href="stories.html">이야기</a><a href="library.html">라이브러리</a><a href="about.html">소마소울은</a><a href="letter.html">레터</a><a href="letter.html#privacy">개인정보 안내</a><a href="https://instagram.com/somasoulseoul" target="_blank" rel="noopener">인스타그램 @somasoulseoul</a><span>© 2026 소마소울 서울</span></div></footer>
+<script src="site.js"></script><script src="library.js"></script>
+</body>
+</html>
